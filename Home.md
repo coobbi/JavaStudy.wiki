@@ -18,4 +18,4 @@ The effect of this app is the same as the command below:
 
 **Hello** is the **Hello.class**. Select the .class file you want to run.
 
-2）If the A.class that needs to be run depends on B.jar, you can add B.jar through the "add jars to classpath" options on the settings page, and then run A.class.
+2）If the A.class that needs to be run depends on B.jar, you can add B.jar through the "**Add jars to classpath**" options on the settings page, and then run A.class.
